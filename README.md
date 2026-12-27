@@ -2,4 +2,3 @@
 - [《自由的窄廊》下载 PDF](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/The-Narrow-Corridor.zh-CN.pdf) · [繁体 EPUB](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/The-Narrow-Corridor.zh-TW.epub)
 - [《人类简史》下载 PDF](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/Sapiens.zh-CN.pdf) · [繁体 EPUB](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/Sapiens.zh-TW.epub)
 - [《连结》下载 PDF](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/Nexus.zh-CN.pdf) · [繁体 EPUB](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/Nexus.zh-TW.epub)
-- [《可能性的艺术》下载 PDF](https://github.com/HyePriest/Why-Nations-Fail-The-Narrow-Corridor/releases/download/books-v1/The-Art-of-Possibility.zh-CN.pdf)
